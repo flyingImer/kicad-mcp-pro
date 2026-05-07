@@ -372,7 +372,7 @@ def register(mcp: FastMCP) -> None:
             artifacts=[ArtifactRef(path=str(dsn_path), kind="dsn")],
             state_delta=StateDelta(
                 summary=(
-                    f"Specctra DSN ready at {dsn_path}. "
+                    f"Specctra DSN ready at {_relative_project_path(dsn_path)}. "
                     "You can route it with route_autoroute_freerouting()."
                 ),
                 changed_files=[str(dsn_path)],
@@ -398,7 +398,7 @@ def register(mcp: FastMCP) -> None:
             artifacts=[ArtifactRef(path=str(staged), kind="ses")],
             state_delta=StateDelta(
                 summary=(
-                    f"Specctra SES session staged at {staged}. "
+                    f"Specctra SES session staged at {_relative_project_path(staged)}. "
                     "KiCad 10 still requires importing the session from the PCB Editor UI."
                 ),
                 changed_files=[str(staged)],
