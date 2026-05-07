@@ -118,9 +118,6 @@ CLI_FAILURE_TOOL_NAMES: frozenset[str] = frozenset(
         "export_svg",
         "export_dxf",
         "get_board_stats",
-        "route_export_dsn",
-        "route_autoroute_freerouting",
-        "route_import_ses",
     }
 )
 _TOOL_LIMITERS: dict[str, anyio.CapacityLimiter] = {}
